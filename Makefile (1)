@@ -1,0 +1,11 @@
+CC = gcc
+CFLAGS = -Wall -Wextra -g
+TARGET = process_simulator
+
+all: $(TARGET)
+
+$(TARGET): process_simulator.c
+	$(CC) $(CFLAGS) process_simulator.c -o $(TARGET)
+
+clean:
+	rm -f $(TARGET)
